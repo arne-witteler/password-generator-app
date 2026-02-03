@@ -1,0 +1,203 @@
+@import url(variables.css);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-family);
+  color: var(--color-grey-200)
+}
+
+body {
+  background-color: var(--color-grey-900);
+  color: var(--color-white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.generator {
+  width: 100%;
+  padding: 0 16px;
+}
+
+.generator__container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.generator__header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.generator__title {
+  font: var(--text-preset-4);
+  color: var(--color-grey-600);
+  text-align: center;
+}
+
+.generator__output {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--color-grey-800);
+  padding: 16px;
+}
+
+.generator__password {
+  font: var(--text-preset-2);
+  word-break: break-all;
+}
+
+.generator__copy-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.generator__input--length {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  background: transparent;
+  cursor: pointer;
+  height: 8px;
+}
+
+
+.generator__input--length::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 28px;
+  height: 28px;
+  background-color: var(--color-grey-200);
+  border-radius: 50%;
+  margin-top: -8px;
+}
+
+.generator__input--length::-moz-range-thumb {
+  width: 28px;
+  height: 28px;
+  background-color: var(--color-grey-200);
+  border-radius: 50%;
+  border: none;
+}
+
+.generator__settings {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-grey-800);
+  padding: 16px;
+}
+
+.generator__setting {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.generator__setting--length {
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: stretch;
+  margin-bottom: 32px;
+  gap: 8px;
+}
+
+.generator__setting-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.generator__length-output {
+  font: var(--text-preset-2);
+  color: var(--color-green-200);
+  padding: 0;
+}
+
+.generator__options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.generator__bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.generator__password-strength {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  background-color: var(--color-grey-850);
+}
+
+.generator__password-strength-text {
+  font: var(--text-preset-3);
+  color: var(--color-grey-600);
+  text-transform: uppercase;
+}
+
+.generator__strength-indicator {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.generator__strength-level {
+  font: var(--text-preset-3);
+  text-transform: uppercase;
+  color: var(--color-grey-200);
+}
+
+.generator__strength-bar {
+  display: flex;
+  gap: 8px;
+}
+
+.generator__strength-bar-item {
+  width: 10px;
+  height: 28px;
+  background-color: transparent;
+  border: 2px solid var(--color-grey-200);
+}
+
+.generator__strength-bar-item.active {
+  background-color: var(--color-red-500);
+  border: none;
+}
+
+.generator__button {
+  display: flex;
+  width: 100%;
+  padding: 16px;
+  background-color: var(--color-green-200);
+  border: none;
+  cursor: pointer;
+  font: var(--text-preset-4);
+  color: var(--color-grey-800);
+  text-transform: uppercase;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+}
+
+.attribution {
+  font-size: 12px;
+  text-align: center;
+  margin-top: 16px;
+  color: var(--color-grey-200);
+}
+
+.attribution a {
+  color: var(--color-green-200);
+  text-decoration: none;
+}
