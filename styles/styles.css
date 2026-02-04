@@ -66,10 +66,33 @@ body {
   width: 75%;
 }
 
+.generator__password--active {
+  color: var(--color-white);
+}
+
 .generator__copy-button {
   background: none;
   border: none;
   cursor: pointer;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.generator__copy-button--active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.generator__copy-feedback {
+  font: var(--text-preset-3);
+  color: var(--color-green-200);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.generator__copy-feedback--visible {
+  opacity: 1;
 }
 
 .generator__input--length {
@@ -215,6 +238,26 @@ body {
 
 .generator__strength-bar-item.active {
   background-color: var(--color-red-500);
+  border: none;
+}
+
+.generator__strength-bar-item.active.red {
+  background-color: var(--color-red-500);
+  border: none;
+}
+
+.generator__strength-bar-item.active.orange {
+  background-color: var(--color-orange-400);
+  border: none;
+}
+
+.generator__strength-bar-item.active.yellow {
+  background-color: var(--color-yellow-300);
+  border: none;
+}
+
+.generator__strength-bar-item.active.green {
+  background-color: var(--color-green-200);
   border: none;
 }
 
