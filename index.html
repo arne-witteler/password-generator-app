@@ -16,7 +16,7 @@
         <div class="generator__header">
           <h1 class="generator__title">Password Generator</h1>
           <div class="generator__output">
-            <p class="generator__password">P4$5W0rD!</p>
+            <p class="generator__password"></p>
             <button class="generator__copy-button" aria-label="Copy to clipboard">
               <img src="./images/icon-copy.svg" alt="Copy icon"/>
             </button>
@@ -34,23 +34,35 @@
 
           <div class="generator__options">
             <div class="generator__setting">
-              <input class="generator__input generator__input--uppercase" type="checkbox" id="uppercase"/>
-              <label class="generator__label" for="uppercase">Include Uppercase Letters</label>
+              <label class="generator__label">
+                <input class="generator__input generator__input--uppercase" type="checkbox" id="uppercase"/>
+                <span class="generator__custom-checkbox"></span>
+                Include Uppercase Letters
+              </label>
             </div>
 
             <div class="generator__setting">
-              <input class="generator__input generator__input--lowercase" type="checkbox" id="lowercase"/>
-              <label class="generator__label" for="lowercase">Include Lowercase Letters</label>
+              <label class="generator__label">
+                <input class="generator__input generator__input--lowercase" type="checkbox" id="lowercase"/>
+                <span class="generator__custom-checkbox"></span>
+                Include Lowercase Letters
+              </label>
             </div>
 
             <div class="generator__setting">
-              <input class="generator__input generator__input--numbers" type="checkbox" id="numbers"/>
-              <label class="generator__label" for="numbers">Include Numbers</label>
+              <label class="generator__label">
+                <input class="generator__input generator__input--numbers" type="checkbox" id="numbers"/>
+                <span class="generator__custom-checkbox"></span>
+                Include Numbers
+              </label>
             </div>
 
             <div class="generator__setting">
-              <input class="generator__input generator__input--symbols" type="checkbox" id="symbols"/>
-              <label class="generator__label" for="symbols">Include Symbols</label>
+              <label class="generator__label">
+                <input class="generator__input generator__input--symbols" type="checkbox" id="symbols"/>
+                <span class="generator__custom-checkbox"></span>
+                Include Symbols
+              </label>
             </div>
           </div>
 

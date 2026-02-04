@@ -20,6 +20,7 @@ body {
 .generator {
   width: 100%;
   padding: 0 16px;
+  max-width: 540px;
 }
 
 .generator__container {
@@ -40,6 +41,14 @@ body {
   text-align: center;
 }
 
+.generator__label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  position: relative;
+}
+
 .generator__output {
   display: flex;
   justify-content: space-between;
@@ -49,8 +58,12 @@ body {
 }
 
 .generator__password {
-  font: var(--text-preset-2);
+  font: var(--text-preset-4);
   word-break: break-all;
+  background: none;
+  border: none;
+  color: var(--color-white);
+  width: 75%;
 }
 
 .generator__copy-button {
@@ -96,7 +109,30 @@ body {
 .generator__setting {
   display: flex;
   align-items: center;
-  gap: 16px;
+}
+
+.generator__input--uppercase,
+.generator__input--lowercase,
+.generator__input--numbers,
+.generator__input--symbols {
+  position: absolute;
+  opacity: 0;
+}
+
+.generator__custom-checkbox {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--color-grey-200);
+  display: inline-block;
+  background-color: transparent;
+}
+
+.generator__input:checked + .generator__custom-checkbox {
+  background-color: var(--color-green-200);
+  border: none;
+  background-image: url('../images/icon-check.svg');
+  background-repeat: no-repeat;
+  background-position: center;
 }
 
 .generator__setting--length {
@@ -200,4 +236,25 @@ body {
 .attribution a {
   color: var(--color-green-200);
   text-decoration: none;
+}
+
+
+@media (min-width: 768px) {
+
+  .generator__header {
+    gap: 32px;
+  }
+
+  .generator__title {
+    font: var(--text-preset-2);
+  }
+
+  .generator__label {
+    font: var(--text-preset-3);
+  }
+
+  .generator__password {
+    font: var(--text-preset-2);
+    width: 70%;
+  }
 }
