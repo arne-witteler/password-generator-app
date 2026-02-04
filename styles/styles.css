@@ -62,7 +62,7 @@ body {
   word-break: break-all;
   background: none;
   border: none;
-  color: var(--color-white);
+  color: var(--color-grey-700);
   width: 75%;
 }
 
@@ -73,12 +73,19 @@ body {
 }
 
 .generator__input--length {
+  --progress: 50%;
+
   -webkit-appearance: none;
   appearance: none;
   width: 100%;
-  background: transparent;
-  cursor: pointer;
   height: 8px;
+  cursor: pointer;
+
+  background: linear-gradient(
+    to right,
+    var(--color-green-200) var(--progress),
+    var(--color-grey-900) var(--progress)
+  );
 }
 
 
